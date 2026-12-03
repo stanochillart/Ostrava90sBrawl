@@ -34,4 +34,6 @@ Toňo is not the Batman of Ostrava. He wants to sleep.
 
 **[Download Ostrava 90's Brawl](https://github.com/stanochillart/Ostrava90sBrawl/releases/download/v1.2/Ostrava90sBrawl-1.2.apk)**
 
+Pro bono (free of charge). Source is not published. See LICENSE.
+
 StanoChillArt · [stanochillart.wordpress.com](https://stanochillart.wordpress.com/)
